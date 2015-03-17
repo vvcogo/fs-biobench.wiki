@@ -3,7 +3,7 @@
 
 # Using the FS-BioBench
 - Preparing the usage
-- Running a single workflow
+- [Running a single workflow](https://github.com/vvcogo/fs-biobench/wiki/Running-a-Single-Workflow)
 - Running an experiment
 
 # Customizing the FS-BioBench
