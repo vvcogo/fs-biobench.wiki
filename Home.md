@@ -10,3 +10,5 @@
 - Writing new workflows
 
 # Contributing to the FS-BioBench
+- Proposing new workflows
+- Suggesting enhancements or issuing bugs
