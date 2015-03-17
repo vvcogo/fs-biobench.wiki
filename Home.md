@@ -3,7 +3,7 @@
 - Implemented workflows
 
 # Using the FS-BioBench
-- Preparing the usage
+- [Preparing the usage](https://github.com/vvcogo/fs-biobench/wiki/Preparing-the-Usage)
 - [Running a single workflow](https://github.com/vvcogo/fs-biobench/wiki/Running-a-Single-Workflow)
 - Running an experiment
 
