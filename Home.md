@@ -6,6 +6,9 @@
 - [Running a single workflow](https://github.com/vvcogo/fs-biobench/wiki/Running-a-Single-Workflow)
 - Running an experiment
 
+# Troubleshooting
+- Common errors and how to solve them
+
 # Customizing the FS-BioBench
 - Writing new workflows
 
