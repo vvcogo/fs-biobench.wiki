@@ -15,6 +15,6 @@ Each workflow requires different parameters, which can be verified by running th
 
 The \<workflow_name\> argument is replaced by the name of the chosen workflow (e.g., w1_genotyping), and the program will return the required parameters for that workflow (e.g., \<num_variations\> \<out_genotyping\>).
 
-Finally, you may run the chosen workflow with the appropriate arguments:
+Finally, you may run the chosen workflow with the appropriate arguments, for example:
 
 `$ python3 fs-biobench.py -w w1_genotyping 960614 out_w1.txt`
