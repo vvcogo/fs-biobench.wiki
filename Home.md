@@ -1,5 +1,6 @@
 # Understanding the FS-BioBench
 - The FS-BioBench
+- Implemented workflows
 
 # Using the FS-BioBench
 - Preparing the usage
