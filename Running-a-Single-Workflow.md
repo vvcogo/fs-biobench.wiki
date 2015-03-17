@@ -1,5 +1,5 @@
 ## The Short Answer
-Replace the workflow name and other arguments in the following command, and execute it:
+Replace the workflow name and other arguments in the following command, and run it:
 
 `$ python3 fs-biobench.py -w <workflow_name> [<arg1> <arg2> ...]`
 
