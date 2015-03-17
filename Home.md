@@ -5,7 +5,7 @@
 # Using the FS-BioBench
 - [Preparing the usage](https://github.com/vvcogo/fs-biobench/wiki/Preparing-the-Usage)
 - [Running a single workflow](https://github.com/vvcogo/fs-biobench/wiki/Running-a-Single-Workflow)
-- Running an experiment
+- [Running an experiment](https://github.com/vvcogo/fs-biobench/wiki/Running-an-Experiment)
 
 # Troubleshooting
 - Common errors and how to solve them
