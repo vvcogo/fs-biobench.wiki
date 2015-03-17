@@ -1,4 +1,7 @@
 # Understanding the FS-BioBench
+<img src="http://homepages.lasige.di.fc.ul.pt/~vielmo/img/fs-biobench/fs-biobench-logo-small.png"
+ alt="FS-BioBench logo" title="FS-BioBench" align="right" />
+
 - [The FS-BioBench](https://github.com/vvcogo/fs-biobench/wiki/The-FS-BioBench)
 - [Implemented workflows](https://github.com/vvcogo/fs-biobench/wiki/Implemented-workflows)
 
